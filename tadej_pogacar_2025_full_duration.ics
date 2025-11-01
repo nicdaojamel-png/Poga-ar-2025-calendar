@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tadej Pogacar Race Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Tadej Pogačar 2025 Race Program
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:UAE_Tour_20250217@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250217
+DTEND;VALUE=DATE:20250224
+SUMMARY:UAE Tour
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Strade_Bianche_20250308@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250308
+DTEND;VALUE=DATE:20250309
+SUMMARY:Strade Bianche
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Milano-Sanremo_20250322@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250322
+DTEND;VALUE=DATE:20250323
+SUMMARY:Milano-Sanremo
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Ronde_van_Vlaanderen_(Tour_of_Flanders)_20250406@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:Ronde van Vlaanderen (Tour of Flanders)
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Paris-Roubaix_20250413@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:Paris-Roubaix
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Amstel_Gold_Race_20250420@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:Amstel Gold Race
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:La_Flèche_Wallonne_20250423@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:La Flèche Wallonne
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Liège-Bastogne-Liège_20250427@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:Liège-Bastogne-Liège
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Critérium_du_Dauphiné_20250608@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250608
+DTEND;VALUE=DATE:20250616
+SUMMARY:Critérium du Dauphiné
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Tour_de_France_20250705@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250705
+DTEND;VALUE=DATE:20250728
+SUMMARY:Tour de France
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Grand_Prix_Cycliste_de_Québec_20250912@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250912
+DTEND;VALUE=DATE:20250913
+SUMMARY:Grand Prix Cycliste de Québec
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Grand_Prix_Cycliste_de_Montréal_20250914@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250914
+DTEND;VALUE=DATE:20250915
+SUMMARY:Grand Prix Cycliste de Montréal
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:World_Championships_-_ITT_20250921@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:World Championships - ITT
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:World_Championships_-_Road_Race_20250928@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20250928
+DTEND;VALUE=DATE:20250929
+SUMMARY:World Championships - Road Race
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:European_Championships_-_Road_Race_20251005@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20251005
+DTEND;VALUE=DATE:20251006
+SUMMARY:European Championships - Road Race
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Tre_Valli_Varesine_20251007@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20251007
+DTEND;VALUE=DATE:20251008
+SUMMARY:Tre Valli Varesine
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+BEGIN:VEVENT
+UID:Il_Lombardia_20251011@pogacar
+DTSTAMP:20251101T022718Z
+DTSTART;VALUE=DATE:20251011
+DTEND;VALUE=DATE:20251012
+SUMMARY:Il Lombardia
+DESCRIPTION:Tadej Pogačar race schedule. Stage race durations included. Dates may adjust based on official announcements.
+END:VEVENT
+END:VCALENDAR
